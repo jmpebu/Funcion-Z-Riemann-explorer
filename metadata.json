@@ -1,0 +1,8 @@
+{
+  "name": "Explorador Visual: Función Zeta de Riemann",
+  "description": "Aplicación interactiva y visual para entender la función Zeta de Riemann, los números complejos, la Hipótesis de Riemann y los números primos sin matemáticas avanzadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
